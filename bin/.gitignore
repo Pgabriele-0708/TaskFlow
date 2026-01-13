@@ -1,0 +1,16 @@
+# Compilados
+bin/
+*.class
+
+# Dados locais
+tasks.db
+
+# Runtime embutido (grande)
+runtime/
+
+# Builds
+dist/
+*.jar
+
+# VS Code
+.vscode/
